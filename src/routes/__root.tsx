@@ -83,6 +83,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:title", content: "Prabhjot Singh" },
       { property: "og:description", content: "Social media and content strategy for Australian VET colleges." },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: "https://prabhjot-portfolio-six.vercel.app/social-preview.png" },
+      { property: "og:image:alt", content: "Prabhjot Singh — Social Media, Content Strategy and Design" },
+      { name: "twitter:image", content: "https://prabhjot-portfolio-six.vercel.app/social-preview.png" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
